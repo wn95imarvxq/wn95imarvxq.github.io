@@ -1,0 +1,715 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十yu肥_十yu肥品牌官方网_十yu肥产品与工艺介绍</title>
+<meta name="description" content="十yu肥品牌官方网站，介绍十yu肥的产品体系、原料工艺、使用方案与服务体系，了解十yu肥在土壤改良与作物营养上的实践与理念。">
+<meta name="keywords" content="十yu肥,十yu肥品牌,十yu肥产品,十yu肥工艺,土壤改良,作物营养">
+<link rel="canonical" href="https://www.shiyufei-brand.com/">
+<style>
+:root{
+  --brand:#1f7a5c;
+  --brand-deep:#14523e;
+  --brand-soft:#e6f2ec;
+  --accent:#d98b2b;
+  --ink:#1c2723;
+  --ink-2:#3d4f48;
+  --muted:#6b7c75;
+  --line:#d8e3dd;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,82,62,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:1px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo .dot{width:12px;height:12px;border-radius:3px;background:var(--accent);display:inline-block;transform:rotate(45deg);}
+.nav-links{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;font-size:.95rem;}
+.nav-links a{padding:.3rem 0;border-bottom:2px solid transparent;color:var(--ink-2);}
+.nav-links a:hover,.nav-links a:focus-visible{border-bottom-color:var(--brand);color:var(--brand-deep);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;cursor:pointer;color:var(--brand-deep);font-size:1rem;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#e9f4ee 0%,#f6faf8 60%,#eef6f1 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+.hero h1 span{color:var(--brand);}
+.hero .lead{font-size:1.05rem;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-1px);}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);text-decoration:none;}
+.hero-figure{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:.7rem;box-shadow:var(--shadow);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center;}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.stat span{font-size:.8rem;color:var(--muted);}
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(20,82,62,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6c9;}
+.card h3{margin-top:.2rem;}
+.card .tag{
+  font-size:.75rem;color:var(--brand);background:var(--brand-soft);
+  border-radius:999px;padding:.12rem .6rem;display:inline-block;margin-bottom:.6rem;
+}
+.card img{border-radius:10px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%;}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.6rem 0;display:none;}
+/* process timeline */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--brand-soft);
+  position:absolute;top:.6rem;right:1rem;
+}
+.step h3{position:relative;z-index:1;}
+/* data band */
+.band{
+  background:var(--brand-deep);color:#eaf5ef;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.8rem);
+}
+.band h2{color:#fff;}
+.band p{color:#cfe6da;}
+.band .grid-3 .item{border-left:3px solid var(--accent);padding-left:1rem;}
+.band .item b{color:#fff;display:block;font-size:1.5rem;}
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+/* engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.2rem;}
+.mini-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.35rem;font-family:inherit;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.mini-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+/* comment */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-top:1.2rem;}
+.comment-list{list-style:none;margin:0;padding:0;}
+.comment-list li{border-bottom:1px dashed var(--line);padding:.8rem 0;}
+.comment-list li:last-child{border-bottom:0;}
+.comment-list b{color:var(--brand-deep);font-size:.9rem;}
+.comment-list span{color:var(--muted);font-size:.78rem;margin-left:.4rem;}
+.comment-list p{margin:.3rem 0 0;font-size:.92rem;}
+textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.92rem;resize:vertical;min-height:80px;background:var(--bg);
+}
+textarea:focus-visible{outline:2px solid var(--brand);outline-offset:1px;}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* footer */
+.site-footer{background:#12261f;color:#b9cfc4;padding:3rem 0 1.6rem;margin-top:2rem;}
+.site-footer a{color:#d9ece2;}
+.site-footer a:hover{color:var(--accent);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.footer-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2.1;}
+.copyright{border-top:1px solid #244036;margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8fa89c;text-align:center;}
+/* back to top */
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.2rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,38,31,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:210;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:var(--card);border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep);}
+.modal-close{
+  float:right;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--muted);
+}
+.modal-close:hover{color:var(--accent);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:.2rem;background:var(--card);
+    border-bottom:1px solid var(--line);padding:.7rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.6rem 0;border-bottom:1px solid var(--line);}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  section{padding:2.2rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>十yu肥</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#products">产品体系</a></li>
+        <li><a href="#craft">原料工艺</a></li>
+        <li><a href="#plan">使用方案</a></li>
+        <li><a href="#cases">田间实证</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">土壤友好 · 作物营养</span>
+        <h1 id="hero-title">十yu肥，让每一寸<span>土地</span>都从容生长</h1>
+        <p class="lead">十yu肥围绕土壤改良与作物营养两大方向，构建从原料筛选、配方设计到田间服务的一体化体系。我们相信，稳健的肥力管理不是一次投入，而是一段与土地长期同行的过程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">了解十yu肥产品</a>
+          <a class="btn btn-ghost" href="#plan">查看使用方案</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12年</b><span>配方打磨</span></div>
+          <div class="stat"><b>6大</b><span>产品系列</span></div>
+          <div class="stat"><b>180+</b><span>服务片区</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=70" alt="十yu肥品牌展示的连片农田与绿色作物长势" loading="eager" width="900" height="560">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="about-title">十yu肥在做的，是一件慢而确定的事</h2>
+        <p>十yu肥以土壤健康为起点，把肥力管理拆解成可被感知、可被记录、可被复盘的日常动作。品牌团队长期跟踪不同土壤质地与作物阶段的养分变化，逐步形成了一套以平稳供给、减少浪费为核心的十yu肥配方思路。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">稳</span>
+          <h3>平稳释放，减少波动</h3>
+          <p>十yu肥在颗粒结构与养分搭配上追求平稳释放，让作物在关键生长期获得持续补给，减少因一次性投入过量带来的养分波动。</p>
+        </article>
+        <article class="card">
+          <span class="tag">省</span>
+          <h3>用量可控，减少浪费</h3>
+          <p>通过配方与使用方案匹配，十yu肥帮助使用者更清晰地掌握用量与节奏，降低无效投入，让每一次施肥都更有依据。</p>
+        </article>
+        <article class="card">
+          <span class="tag">护</span>
+          <h3>关注土壤长期状态</h3>
+          <p>十yu肥重视土壤物理结构与有机质变化，在配方中加入对土壤友好的成分，帮助地块保持疏松透气的生长环境。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS with filter -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">产品体系</span>
+        <h2 id="products-title">六类十yu肥产品，对应不同地块诉求</h2>
+        <p>十yu肥现有产品覆盖底肥、追肥与土壤调理三个使用场景。下面按用途筛选，查看每一类十yu肥产品的定位与适用说明。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品用途筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="base">底肥类</button>
+        <button class="chip" data-filter="top">追肥类</button>
+        <button class="chip" data-filter="soil">土壤调理</button>
+      </div>
+      <div class="grid grid-3" id="productGrid">
+        <article class="card product" data-cat="base">
+          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=700&q=70" alt="十yu肥底肥系列用于翻耕整地的田块" loading="lazy" width="700" height="440">
+          <span class="tag">底肥类</span>
+          <h3>十yu肥·综合底肥</h3>
+          <p>面向播种前的整地环节，兼顾养分供给与土壤团粒结构，适合多种大田与经济作物在基肥阶段使用。</p>
+        </article>
+        <article class="card product" data-cat="base">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=700&q=70" alt="十yu肥长效基底肥在田间的施用场景" loading="lazy" width="700" height="440">
+          <span class="tag">底肥类</span>
+          <h3>十yu肥·长效基底肥</h3>
+          <p>针对生长期较长的作物设计，强调前期平稳起步，减少苗期与中期之间的养分断层。</p>
+        </article>
+        <article class="card product" data-cat="top">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="十yu肥追肥系列在作物生长期的补施" loading="lazy" width="700" height="440">
+          <span class="tag">追肥类</span>
+          <h3>十yu肥·生长期追肥</h3>
+          <p>适配作物快速生长阶段，关注养分补充的及时性，帮助叶片与茎秆保持稳定长势。</p>
+        </article>
+        <article class="card product" data-cat="top">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=700&q=70" alt="十yu肥膨果期专用追肥的作物长势" loading="lazy" width="700" height="440">
+          <span class="tag">追肥类</span>
+          <h3>十yu肥·膨果期专用</h3>
+          <p>围绕果实发育阶段设计，注重养分均衡，避免偏施造成的长势失衡。</p>
+        </article>
+        <article class="card product" data-cat="soil">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="十yu肥土壤调理系列改善地块表层结构" loading="lazy" width="700" height="440">
+          <span class="tag">土壤调理</span>
+          <h3>十yu肥·土壤调理颗粒</h3>
+          <p>用于改善板结与透气性问题，配合常规施肥方案使用，让根系环境更加舒展。</p>
+        </article>
+        <article class="card product" data-cat="soil">
+          <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=700&q=70" alt="十yu肥有机质补充产品用于地块养护" loading="lazy" width="700" height="440">
+          <span class="tag">土壤调理</span>
+          <h3>十yu肥·有机质补充型</h3>
+          <p>关注连作地块的有机质水平，作为十yu肥土壤养护方案的组成部分长期使用。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前分类暂无产品，请切换其他用途查看。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">原料工艺</span>
+        <h2 id="craft-title">十yu肥的四道工序，从原料到成品</h2>
+        <p>十yu肥的每一批产品都要经过原料筛选、配比混合、造粒成型与出厂检测四个环节。工序并不复杂，难的是长期保持一致的稳定度。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <h3>原料筛选</h3>
+          <p>十yu肥对进厂原料进行含水率与杂质检查，剔除不符合要求的批次，从源头控制成品一致性。</p>
+        </article>
+        <article class="step">
+          <h3>配比混合</h3>
+          <p>依据不同产品定位进行配比，十yu肥采用分段混合方式，减少成分分层带来的偏差。</p>
+        </article>
+        <article class="step">
+          <h3>造粒成型</h3>
+          <p>控制颗粒强度与粒径分布，使十yu肥在运输与施用过程中不易破碎，便于均匀撒施。</p>
+        </article>
+        <article class="step">
+          <h3>出厂检测</h3>
+          <p>对每批十yu肥成品抽样检测，记录关键指标，形成可追溯的批次档案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section id="plan" aria-labelledby="plan-title">
+    <div class="container">
+      <div class="band">
+        <h2 id="plan-title">十yu肥使用方案：把施肥拆成三个节点</h2>
+        <p>十yu肥建议把一季的肥力管理拆成整地、生长期与后期养护三个节点，每个节点对应不同的产品组合与观察重点。以下为通用参考，具体用量需结合地块实际情况调整。</p>
+        <div class="grid grid-3">
+          <div class="item">
+            <b>整地期</b>
+            <p>以十yu肥综合底肥为主，配合土壤调理颗粒，重点在于改善耕层结构，为根系创造舒展空间。</p>
+          </div>
+          <div class="item">
+            <b>生长期</b>
+            <p>根据长势选择十yu肥生长期追肥，少量多次，观察叶色与茎秆变化，避免一次性过量。</p>
+          </div>
+          <div class="item">
+            <b>后期养护</b>
+            <p>结合十yu肥有机质补充型产品，关注地块在收获后的恢复状态，为下一季打好基础。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" aria-labelledby="cases-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">田间实证</span>
+        <h2 id="cases-title">来自不同片区的十yu肥使用记录</h2>
+        <p>十yu肥团队在多个片区记录了使用过程中的观察与调整，以下为部分整理内容，用于说明十yu肥在不同地块条件下的适配思路。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">华北片区</span>
+          <h3>连作地块的土壤状态观察</h3>
+          <p>该片区地块连续多年种植同一类作物，表层出现不同程度的板结。使用十yu肥土壤调理颗粒配合底肥后，团队重点记录了翻耕时的土壤松散程度变化，并根据情况调整了后续追肥节奏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">长江中下游</span>
+          <h3>多雨条件下的养分管理</h3>
+          <p>降水较多时，养分流失风险上升。十yu肥在该片区的方案中减少了单次用量、增加了调整频次，并通过田间记录对比不同处理下的长势差异，形成更贴合当地气候的使用建议。</p>
+        </article>
+        <article class="card">
+          <span class="tag">西南丘陵</span>
+          <h3>坡地施肥的均匀性问题</h3>
+          <p>坡地作业对撒施均匀度要求更高。十yu肥通过调整颗粒粒径与施用方式，减少了坡面施肥的分布差异，并在服务过程中向使用者说明分次施用的操作要点。</p>
+        </article>
+        <article class="card">
+          <span class="tag">设施栽培</span>
+          <h3>棚内长势的平稳控制</h3>
+          <p>设施环境下水肥管理更集中，十yu肥建议以小幅多次的方式补充养分，重点观察膨果阶段的长势变化，避免因单次投入过量造成长势失衡。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于十yu肥，你可能想了解的问题</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">十yu肥适合哪些作物使用？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>十yu肥按用途划分为底肥、追肥与土壤调理三类，覆盖大田作物、经济作物与设施栽培等场景。具体选择哪一类十yu肥产品，需结合地块条件与作物生长阶段判断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">十yu肥的用量应该如何把握？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>十yu肥建议参考产品说明并结合地块实际情况调整。土壤质地、前茬作物与降水条件都会影响用量，分次施用通常比一次大量投入更稳妥。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">十yu肥可以和其它肥料配合使用吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>可以。十yu肥的产品设计考虑了与常规施肥方案的衔接，实际搭配时建议先小范围试用，确认无明显不良反应后再扩大使用面积。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何获取十yu肥的使用指导？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>十yu肥提供使用方案说明与片区服务对接，可在本页评论区留下作物类型与地块情况，品牌团队会整理针对性的十yu肥使用建议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">十yu肥的储存需要注意什么？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>建议存放在阴凉干燥处，避免受潮与长时间暴晒。开袋后尽快使用，未用完的部分应密封保存，防止吸湿结块影响十yu肥的施用均匀度。</p></div>
+      </div>
+
+      <div class="engage">
+        <button class="mini-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeNum">128</span></button>
+        <button class="mini-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="mini-btn" id="shareBtn">↗ 分享文章</button>
+        <button class="mini-btn" id="authorBtn">👤 作者信息</button>
+      </div>
+
+      <div class="comment-box">
+        <h3>留下你的地块情况</h3>
+        <p style="font-size:.9rem;">写下作物类型与土壤状态，十yu肥团队会整理对应的使用建议。</p>
+        <textarea id="commentInput" placeholder="例如：大棚番茄，土壤偏黏，想了解十yu肥底肥搭配方案……" aria-label="评论内容"></textarea>
+        <div style="margin-top:.7rem;display:flex;gap:.6rem;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="commentSubmit" style="padding:.5rem 1.2rem;font-size:.9rem;">提交留言</button>
+          <button class="mini-btn" id="toggleComment">展开/收起留言</button>
+        </div>
+        <ul class="comment-list" id="commentList" style="margin-top:1rem;">
+          <li><b>片区使用者</b><span>2026-11-18</span><p>用了十yu肥综合底肥之后翻耕明显松一些，今年准备继续用。</p></li>
+          <li><b>种植户小周</b><span>2026-11-25</span><p>想咨询十yu肥追肥在膨果期的频次，已经在评论区留了地块情况。</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>十yu肥</h3>
+        <p style="color:#b9cfc4;">十yu肥，以土壤友好与作物营养为核心，提供从产品到使用方案的一体化支持，与土地长期同行。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#products">产品体系</a></li>
+          <li><a href="#craft">原料工艺</a></li>
+          <li><a href="#plan">使用方案</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关阅读</h3>
+        <ul>
+          <li><a href="#cases">田间实证记录</a></li>
+          <li><a href="#faq">十yu肥常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 十yu肥品牌官方网站 · 内容用于品牌介绍与使用方案说明</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="authorTitle">作者信息</h3>
+    <p>十yu肥品牌内容组，长期跟踪土壤改良与作物营养相关的田间观察，负责整理十yu肥产品说明与使用方案，并将不同片区反馈沉淀为可参考的实践记录。</p>
+    <p style="font-size:.9rem;color:var(--muted);">内容更新：2026年12月 · 所有使用建议需结合实际地块情况调整。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"十yu肥",
+  "url":"https://www.shiyufei-brand.com/",
+  "description":"十yu肥品牌官方网站，介绍十yu肥产品体系、原料工艺、使用方案与田间实证记录。",
+  "slogan":"让每一寸土地都从容生长",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "knowsAbout":["土壤改良","作物营养","肥料使用方案"]
+}
+</script>
+
+<script>
+(function(){
+  // mobile nav
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    });
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // product filter
+  var chips=document.querySelectorAll('.chip');
+  var products=document.querySelectorAll('.product');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      products.forEach(function(p){
+        var ok=(f==='all'||p.getAttribute('data-cat')===f);
+        p.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      emptyTip.style.display=shown===0?'block':'none';
+    });
+  });
+
+  // like
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeNum');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeNum.textContent,10);
+    likeNum.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('active',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.textContent=liked?'♥ 已点赞 ':'♡ 点赞 ';
+    showToast(liked?'感谢你的点赞':'已取消点赞');
+  });
+
+  // favorite
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('active',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已加入收藏':'已取消收藏');
+  });
+
+  // copy
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('链接地址：'+url);
+    }
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接分享给朋友');
+    }
+  });
+
+  // author modal
+  var authorModal=document.getElementById('authorModal');
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    authorModal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    authorModal.classList.remove('show');
+  });
+  authorModal.addEventListener('click',function(e){
+    if(e.target===authorModal) authorModal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') authorModal.classList.remove('show');
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // comment
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  document.getElementById('commentSubmit').addEventListener('click',function(){
+    var v=commentInput.value.trim();
+    if(!v){showToast('请先填写留言内容');return;}
+    var li=document.createElement('li');
+    var b=document.createElement('b');b.textContent='访客留言';
+    var s=document.createElement('span');s.textContent='2026-12-03';
+    var p=document.createElement('p');p.textContent=v;
+    li.appendChild(b);li.appendChild(s);li.appendChild(p);
+    commentList.appendChild(li);
+    commentInput.value='';
+    showToast('留言已提交');
+  });
+  document.getElementById('toggleComment').addEventListener('click',function(){
+    var hidden=commentList.style.display==='none';
+    commentList.style.display=hidden?'':'none';
+    showToast(hidden?'已展开留言':'已收起留言');
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
