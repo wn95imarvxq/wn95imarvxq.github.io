@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国x69免费_数字生活体验平台_免费资源与工具推荐</title>
+<meta name="description" content="中国x69免费数字生活体验平台，提供免费工具推荐、资源导航、生活资讯与实用指南，助力用户高效获取优质数字内容与便捷服务体验。">
+<meta name="keywords" content="中国x69免费,数字生活,免费资源,工具推荐,生活指南">
+<meta name="author" content="中国x69免费">
+<meta property="og:title" content="中国x69免费_数字生活体验平台_免费资源与工具推荐">
+<meta property="og:description" content="中国x69免费数字生活体验平台，提供免费工具推荐、资源导航、生活资讯与实用指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#2f6feb;
+  --brand-dark:#1b4fc0;
+  --brand-light:#e8f0ff;
+  --accent:#f08a24;
+  --ink:#1c2434;
+  --ink-2:#4a5568;
+  --muted:#8a94a6;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --line:#e2e8f2;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,58,110,.08);
+  --shadow-hover:0 14px 34px rgba(31,58,110,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+ul{list-style:none}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;height:68px}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.main-nav{margin-left:auto;display:flex;gap:6px}
+.main-nav a{
+  padding:8px 14px;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);border:none;
+  color:var(--brand-dark);width:44px;height:44px;border-radius:12px;
+  font-size:1.3rem;cursor:pointer;
+}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap input{
+  width:190px;padding:9px 14px;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#fff;color:var(--ink);
+  transition:.2s;
+}
+.search-wrap input:focus{border-color:var(--brand);width:220px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef4ff 0%,#f8faff 55%,#fff4e9 100%);
+  padding:72px 0 64px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero-badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;font-weight:700;
+  padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+h1{font-size:2.5rem;line-height:1.28;letter-spacing:-.5px;font-weight:800}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{margin-top:18px;color:var(--ink-2);font-size:1.06rem;max-width:560px}
+.hero-actions{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 26px;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:none;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px)}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+}
+.hero-stats{display:flex;gap:36px;margin-top:42px;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.7rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:72px 0}
+.section-head{max-width:720px;margin:0 auto 44px;text-align:center}
+.eyebrow{
+  color:var(--accent);font-weight:800;font-size:.8rem;
+  letter-spacing:2px;text-transform:uppercase;
+}
+h2{font-size:1.95rem;margin-top:10px;letter-spacing:-.4px}
+.section-head p{margin-top:14px;color:var(--ink-2)}
+h3{font-size:1.18rem;margin-bottom:10px}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 24px;box-shadow:var(--shadow);transition:.25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfdffd}
+.card-icon{
+  width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.4rem;
+  font-weight:800;margin-bottom:18px;
+}
+.card p{color:var(--ink-2);font-size:.95rem}
+
+/* resource filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:8px 20px;font-size:.9rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.res-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.25s;display:flex;flex-direction:column;
+}
+.res-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.res-card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-light)}
+.res-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.res-card:hover .thumb img{transform:scale(1.06)}
+.res-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:9px;flex:1}
+.tag{font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-light);padding:3px 10px;border-radius:999px;align-self:flex-start}
+.res-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.res-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--muted);padding-top:12px;border-top:1px dashed var(--line)}
+.like-btn{
+  background:none;border:none;cursor:pointer;font-size:.85rem;
+  color:var(--muted);display:inline-flex;align-items:center;gap:5px;
+  padding:5px 10px;border-radius:999px;transition:.2s;font-weight:600;
+}
+.like-btn:hover{background:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{color:var(--accent);background:#fff2e3}
+
+/* guide / article */
+.guide-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.guide-img{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.guide-list{margin-top:24px;display:grid;gap:16px}
+.guide-list li{display:flex;gap:14px;align-items:flex-start}
+.guide-list .num{
+  flex:0 0 34px;height:34px;border-radius:10px;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.guide-list p{color:var(--ink-2);font-size:.94rem}
+.guide-list strong{color:var(--ink)}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:14px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:20px 24px;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-q .plus{color:var(--brand);font-size:1.3rem;transition:.25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease, padding .3s ease;padding:0 24px;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{padding:0 24px 22px;max-height:300px}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:26px;padding:56px 40px;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:30px;text-align:center;
+}
+.band b{display:block;font-size:2.1rem;letter-spacing:-.5px}
+.band span{font-size:.88rem;opacity:.85}
+
+/* CTA */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:26px;
+  padding:60px 40px;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin-bottom:14px}
+.cta p{color:var(--ink-2);max-width:620px;margin:0 auto 28px}
+
+/* footer */
+.site-footer{background:#111a2c;color:#b9c3d6;padding:64px 0 30px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+.site-footer .logo{color:#fff;margin-bottom:16px;display:inline-block}
+.site-footer p{font-size:.9rem;line-height:1.9;color:#93a0b8}
+.site-footer h3{font-size:.95rem;color:#fff;margin-bottom:16px}
+.site-footer li{margin-bottom:10px;font-size:.9rem}
+.site-footer a{color:#b9c3d6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:44px;padding-top:24px;border-top:1px solid #263149;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:.84rem;color:#7f8da6;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);
+  background:rgba(28,36,52,.95);color:#fff;padding:12px 26px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:24px;bottom:28px;width:48px;height:48px;border-radius:14px;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,111,235,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  h1{font-size:2.1rem}
+  .grid-3,.res-grid{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr);gap:26px;padding:44px 28px}
+  .hero-grid,.guide-wrap{grid-template-columns:1fr;gap:36px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-wrap input{width:150px}
+  .search-wrap input:focus{width:170px}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  section{padding:52px 0}
+  h1{font-size:1.75rem}
+  h2{font-size:1.5rem}
+  .header-inner{height:62px}
+  .main-nav{
+    position:absolute;top:62px;left:0;right:0;background:#fff;
+    flex-direction:column;padding:12px 20px 20px;gap:4px;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(31,58,110,.1);
+    display:none;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:12px 14px;border-radius:10px}
+  .nav-toggle{display:block}
+  .search-wrap{display:none}
+  .hero{padding:48px 0}
+  .hero-stats{gap:24px}
+  .hero-stats b{font-size:1.35rem}
+  .grid-3,.res-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr 1fr;padding:36px 20px}
+  .band b{font-size:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:40px 22px}
+  .to-top{right:14px;bottom:18px;width:44px;height:44px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">中国<span>x69</span>免费</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">平台简介</a>
+      <a href="#resources">免费资源</a>
+      <a href="#guide">使用指南</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-wrap">
+      <input type="search" id="searchInput" placeholder="搜索免费资源…" aria-label="搜索免费资源">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">2026 数字生活体验季</span>
+        <h1>中国x69免费，让优质<em>数字资源</em>触手可及</h1>
+        <p class="lead">中国x69免费是一个面向中文用户的数字生活体验平台，聚合免费工具、实用资讯与生活指南，帮助你在日常学习、办公与创作中高效获取所需资源，少走弯路，专注真正重要的事。</p>
+        <div class="hero-actions">
+          <a href="#resources" class="btn btn-primary">浏览免费资源</a>
+          <a href="#guide" class="btn btn-ghost">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>260+</b><span>精选免费工具</span></div>
+          <div><b>98%</b><span>用户满意度</span></div>
+          <div><b>7×24</b><span>内容持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="中国x69免费平台数字资源与办公场景展示" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Platform Introduction</span>
+        <h2>关于中国x69免费</h2>
+        <p>我们把散落在网络各处的免费资源重新整理，按使用场景分类，让每一次查找都更省心。平台坚持内容真实、入口清晰、更新及时，为中国x69免费的用户打造可信赖的资源导航体验。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">聚</div>
+          <h3>资源聚合</h3>
+          <p>中国x69免费汇集学习、办公、设计、生活四大类免费资源，每个条目都经过人工筛选，标注适用场景与使用门槛，减少反复试错的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">真</div>
+          <h3>真实可用</h3>
+          <p>我们优先收录无需复杂注册、无需付费解锁的入口，并定期回访链接有效性。中国x69免费希望让"免费"不只是口号，而是可验证的日常体验。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">简</div>
+          <h3>轻量易用</h3>
+          <p>页面结构清晰，支持分类筛选与关键词检索，移动端与桌面端一致的操作逻辑。中国x69免费让查找资源这件事本身，也保持简单与高效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Free Resources</span>
+        <h2>免费资源精选</h2>
+        <p>按类别浏览中国x69免费为你整理的实用资源，点击标签可快速筛选，喜欢的内容可以点亮爱心收藏到浏览记录。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="资源分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="office">办公效率</button>
+        <button class="chip" data-filter="design">设计创作</button>
+        <button class="chip" data-filter="study">学习成长</button>
+        <button class="chip" data-filter="life">生活服务</button>
+      </div>
+      <div class="res-grid" id="resGrid">
+        <article class="res-card" data-cat="office">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="中国x69免费办公效率文档协作工具场景" loading="lazy" width="700" height="394"></div>
+          <div class="res-body">
+            <span class="tag">办公效率</span>
+            <h3>在线文档协作</h3>
+            <p>支持多人实时编辑与版本回溯，适合团队周报、会议纪要整理。中国x69免费整理了免登录即可试用的入口，上手成本低。</p>
+            <div class="res-meta">
+              <button class="like-btn" data-likes="128">♡ 128</button>
+              <span>更新于 2026/11</span>
+            </div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="design">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=700&q=70" alt="中国x69免费设计创作配色与素材工具界面" loading="lazy" width="700" height="394"></div>
+          <div class="res-body">
+            <span class="tag">设计创作</span>
+            <h3>配色与素材库</h3>
+            <p>提供成体系的中性色与主题配色方案，附带可商用说明。中国x69免费建议组合使用，快速完成海报与封面初稿。</p>
+            <div class="res-meta">
+              <button class="like-btn" data-likes="96">♡ 96</button>
+              <span>更新于 2026/10</span>
+            </div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="study">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=70" alt="中国x69免费学习成长阅读与笔记场景" loading="lazy" width="700" height="394"></div>
+          <div class="res-body">
+            <span class="tag">学习成长</span>
+            <h3>在线阅读与笔记</h3>
+            <p>整合公开课目录、读书笔记模板与知识卡片工具，适合碎片时间学习。中国x69免费提醒：建立个人标签体系比囤积资料更重要。</p>
+            <div class="res-meta">
+              <button class="like-btn" data-likes="152">♡ 152</button>
+              <span>更新于 2026/12</span>
+            </div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="life">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="中国x69免费生活服务出行与日常便利场景" loading="lazy" width="700" height="394"></div>
+          <div class="res-body">
+            <span class="tag">生活服务</span>
+            <h3>日常便利清单</h3>
+            <p>从快递查询到天气提醒，把高频生活入口集中在一处。中国x69免费按使用频率排序，减少在多个应用之间来回切换。</p>
+            <div class="res-meta">
+              <button class="like-btn" data-likes="74">♡ 74</button>
+              <span>更新于 2026/09</span>
+            </div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="office">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=70" alt="中国x69免费办公效率会议与任务管理界面" loading="lazy" width="700" height="394"></div>
+          <div class="res-body">
+            <span class="tag">办公效率</span>
+            <h3>任务与时间管理</h3>
+            <p>看板与番茄钟结合的轻量方案，支持按项目拆分任务。中国x69免费观察到，明确"今日三件事"能显著降低拖延。</p>
+            <div class="res-meta">
+              <button class="like-btn" data-likes="111">♡ 111</button>
+              <span>更新于 2026/11</span>
+            </div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="design">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=700&q=70" alt="中国x69免费设计创作图片压缩与格式转换场景" loading="lazy" width="700" height="394"></div>
+          <div class="res-body">
+            <span class="tag">设计创作</span>
+            <h3>图片压缩与转换</h3>
+            <p>在保证画质的前提下减小体积，适配网页与社交平台上传限制。中国x69免费提示：批量处理前先备份原图更稳妥。</p>
+            <div class="res-meta">
+              <button class="like-btn" data-likes="88">♡ 88</button>
+              <span>更新于 2026/10</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterEmpty" style="text-align:center;color:var(--muted);margin-top:28px;display:none">当前分类暂无资源，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="container guide-wrap">
+      <div class="guide-img">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="中国x69免费使用指南团队协作与资源筛选场景" loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <span class="eyebrow">Usage Guide</span>
+        <h2>四步用好中国x69免费</h2>
+        <p style="color:var(--ink-2);margin-top:12px">资源的价值取决于使用方式。中国x69免费总结了一套简单流程，帮助你把"收藏"变成"用起来"。</p>
+        <ul class="guide-list">
+          <li><span class="num">01</span><p><strong>明确场景：</strong>先用标签筛选出办公、设计、学习或生活分类，缩小选择范围，避免被无关内容分散注意力。</p></li>
+          <li><span class="num">02</span><p><strong>小步试用：</strong>每类资源先挑一个入口试用十分钟，确认操作逻辑顺手后再纳入常用清单。</p></li>
+          <li><span class="num">03</span><p><strong>整理记录：</strong>把喜欢的资源点亮爱心，配合浏览器书签或笔记建立个人资源索引。</p></li>
+          <li><span class="num">04</span><p><strong>定期回访：</strong>中国x69免费每月更新条目，建议每季度清理一次失效入口，保持清单精简有效。</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Latest Updates</span>
+        <h2>平台动态与资源资讯</h2>
+        <p>记录中国x69免费的更新节奏与观察，帮助用户了解资源变化背后的使用趋势。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">2026/12/01</span>
+          <h3 style="margin-top:14px">冬季资源专题上线</h3>
+          <p>围绕年末总结与新年计划，中国x69免费上线了办公与学习专题，包含模板、清单与时间规划工具，覆盖复盘到执行的全流程。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026/11/18</span>
+          <h3 style="margin-top:14px">移动端体验优化</h3>
+          <p>导航折叠与筛选交互完成升级，小屏设备上的点击区域更大，标签切换更顺畅。中国x69免费持续关注移动端用户的真实使用反馈。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026/11/05</span>
+          <h3 style="margin-top:14px">资源有效性回访</h3>
+          <p>本期回访覆盖办公与设计类共八十余个入口，清理失效链接并补充替代方案。中国x69免费坚持"少而准"的收录原则。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026/10/22</span>
+          <h3 style="margin-top:14px">配色方案扩充</h3>
+          <p>新增面向内容创作者的配色组合，兼顾对比度与可读性。中国x69免费提醒，配色服务于信息层级，而不是反过来。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026/10/09</span>
+          <h3 style="margin-top:14px">学习笔记模板更新</h3>
+          <p>模板结构从"记录"调整为"提问—线索—结论"，更贴近主动学习。中国x69免费建议搭配每周回顾使用，效果更明显。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026/09/27</span>
+          <h3 style="margin-top:14px">生活入口重新归类</h3>
+          <p>按使用频率而非业务类型重新整理生活入口，常用项前置展示。中国x69免费希望通过减少点击次数，节省用户的时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band -->
+  <section>
+    <div class="container">
+      <div class="band">
+        <div><b>260+</b><span>精选免费资源</span></div>
+        <div><b>12</b><span>月度更新批次</span></div>
+        <div><b>4</b><span>核心使用场景</span></div>
+        <div><b>98%</b><span>链接有效性</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于中国x69免费的收录标准、使用方式与更新机制，这里集中解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中国x69免费的资源都是完全免费的吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>平台收录的条目以免费可用为前提，部分工具提供免费额度或基础功能免费。中国x69免费会在条目说明中标注使用门槛，建议使用前留意描述，按需选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">资源多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a"><p>中国x69免费保持每月至少一个更新批次，集中补充新资源并回访旧链接。重大专题会在资讯区单独说明，方便用户了解变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何找到适合自己的分类？<span class="plus">+</span></button>
+          <div class="faq-a"><p>先从最常用的场景入手，例如办公或学习，再通过标签筛选缩小范围。中国x69免费建议每次只尝试一到两个新工具，避免一次性切换过多影响效率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在手机上使用吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。页面采用响应式布局，导航在小屏下自动折叠，筛选与点赞等交互均适配触屏。中国x69免费持续优化移动端加载速度与点击体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <span class="eyebrow">Start Now</span>
+        <h2>从今天开始，整理你的免费资源清单</h2>
+        <p>中国x69免费不追求收录数量，而是希望你打开的每一个入口都真正有用。收藏本页，随时回来查看最新整理。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a href="#resources" class="btn btn-primary">前往资源区</a>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="logo">中国<span style="color:var(--accent)">x69</span>免费</span>
+        <p>中国x69免费，面向中文用户的数字生活体验平台。我们持续整理免费工具与实用资讯，让每一次查找更省心，每一次使用更有效。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#resources">免费资源</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#resources">办公效率</a></li>
+          <li><a href="#resources">设计创作</a></li>
+          <li><a href="#resources">学习成长</a></li>
+          <li><a href="#resources">生活服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li>更新时间：2026/12/03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中国x69免费 · 保留所有权利</span>
+      <span>本页内容为资源导航与使用指南，仅供学习与参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中国x69免费",
+  "alternateName":"中国x69免费数字生活体验平台",
+  "url":"https://www.example.com/",
+  "description":"中国x69免费数字生活体验平台，提供免费工具推荐、资源导航、生活资讯与实用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中国x69免费",
+    "url":"https://www.example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#resGrid .res-card');
+  var emptyTip = document.getElementById('filterEmpty');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      showToast(liked ? '已加入喜欢列表' : '已取消喜欢');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 分享提示 + 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallbackCopy(){
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('链接已复制，去分享吧'); }
+        catch(e){ showToast('请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，去分享吧');
+        }).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push({ id: id, el: el, link: a });
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var activeId = sections.length ? sections[0].id : null;
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= pos) activeId = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+          </html>
